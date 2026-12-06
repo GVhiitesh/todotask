@@ -52,8 +52,8 @@ export async function dispatchSystemNotification(
           tag: alarm.id,
           renotify: false,
           requireInteraction: instance.priority === 'urgent',
-          icon: '/pwa-192x192.svg',
-          badge: '/pwa-192x192.svg',
+          icon: '/cadence-192.svg',
+          badge: '/cadence-192.svg',
           data: { instanceId: instance.instanceId },
         } as NotificationOptions);
         return;
@@ -64,7 +64,7 @@ export async function dispatchSystemNotification(
       body,
       tag: alarm.id,
       requireInteraction: instance.priority === 'urgent',
-      icon: '/pwa-192x192.svg',
+      icon: '/cadence-192.svg',
     });
     notif.onclick = () => {
       window.focus();

@@ -9,26 +9,26 @@ export default defineConfig({
     tailwindcss(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.svg', 'pwa-192x192.svg', 'pwa-512x512.svg', 'sw-notifications.js'],
+      includeAssets: ['cadence-mark.svg', 'cadence-192.svg', 'cadence-512.svg', 'sw-notifications.js'],
       manifest: {
         name: 'Cadence — Personal Weekly Tasks & Reminders',
         short_name: 'Cadence',
         description:
           'Local-first personal weekly task planner and persistent reminder system.',
         theme_color: '#1D6FF2',
-        background_color: '#0F1115',
+        background_color: '#101012',
         display: 'standalone',
         start_url: '/',
         scope: '/',
         icons: [
           {
-            src: 'pwa-192x192.svg',
+            src: 'cadence-192.svg',
             sizes: '192x192',
             type: 'image/svg+xml',
             purpose: 'any',
           },
           {
-            src: 'pwa-512x512.svg',
+            src: 'cadence-512.svg',
             sizes: '512x512',
             type: 'image/svg+xml',
             purpose: 'any maskable',
