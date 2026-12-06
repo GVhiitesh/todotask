@@ -15,7 +15,7 @@ export default defineConfig({
         short_name: 'Cadence',
         description:
           'Local-first personal weekly task planner and persistent reminder system.',
-        theme_color: '#4F46E5',
+        theme_color: '#1D6FF2',
         background_color: '#0F1115',
         display: 'standalone',
         start_url: '/',
