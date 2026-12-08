@@ -1,0 +1,228 @@
+.naruto-pet-anchor {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 45;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  pointer-events: none;
+}
+
+@media (min-width: 768px) {
+  .naruto-pet-anchor {
+    right: 78px;
+    bottom: 18px;
+  }
+}
+
+.naruto-pet-interactive {
+  pointer-events: auto;
+}
+
+.naruto-speech-bubble {
+  animation: naruto-pop-in 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  transform-origin: bottom right;
+}
+
+@keyframes naruto-pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.naruto-body-rig {
+  transform-origin: bottom center;
+}
+
+/* IDLE */
+.naruto-state-idle {
+  animation: naruto-breathe 2.8s ease-in-out infinite;
+}
+
+@keyframes naruto-breathe {
+  0%,
+  100% {
+    transform: translateY(0) scaleY(1);
+  }
+  50% {
+    transform: translateY(-2.5px) scaleY(1.02);
+  }
+}
+
+/* GREETING */
+.naruto-state-greeting {
+  animation: naruto-greet 0.65s ease-in-out infinite;
+}
+
+@keyframes naruto-greet {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  30% {
+    transform: translateY(-6px) rotate(-4deg);
+  }
+  70% {
+    transform: translateY(-3px) rotate(4deg);
+  }
+}
+
+/* HAPPY */
+.naruto-state-happy {
+  animation: naruto-jump 0.48s cubic-bezier(0.3, 0.7, 0.4, 1) infinite;
+}
+
+@keyframes naruto-jump {
+  0%,
+  100% {
+    transform: translateY(0) scale(1);
+  }
+  50% {
+    transform: translateY(-14px) scale(1.03);
+  }
+}
+
+/* RASENGAN */
+.naruto-state-rasengan {
+  animation: naruto-rasengan-body 0.4s ease-in-out infinite;
+}
+
+@keyframes naruto-rasengan-body {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(2deg);
+  }
+}
+
+.naruto-rasengan-orb {
+  animation: naruto-rasengan-spin 0.6s linear infinite;
+}
+
+@keyframes naruto-rasengan-spin {
+  from {
+    transform: rotate(0deg) scale(0.92);
+  }
+  50% {
+    transform: rotate(180deg) scale(1.1);
+  }
+  to {
+    transform: rotate(360deg) scale(0.92);
+  }
+}
+
+/* SHADOW CLONE */
+.naruto-svg-clone {
+  animation: naruto-clone-pop 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes naruto-clone-pop {
+  from {
+    opacity: 0;
+    transform: scale(0.2);
+  }
+  to {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+}
+
+/* SLEEPING */
+.naruto-state-sleeping {
+  animation: naruto-sleep-nod 3s ease-in-out infinite;
+}
+
+@keyframes naruto-sleep-nod {
+  0%,
+  100% {
+    transform: translateY(6px) rotate(6deg);
+  }
+  50% {
+    transform: translateY(8px) rotate(9deg);
+  }
+}
+
+/* DISAPPOINTED */
+.naruto-state-disappointed {
+  animation: naruto-sigh 3.2s ease-in-out infinite;
+}
+
+@keyframes naruto-sigh {
+  0%,
+  100% {
+    transform: translateY(2px) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(4px) rotate(2deg);
+  }
+}
+
+/* SAGE MODE */
+.naruto-state-sage_mode {
+  animation: naruto-breathe 1.6s ease-in-out infinite;
+}
+
+.naruto-sage-aura {
+  animation: naruto-aura-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes naruto-aura-pulse {
+  0%,
+  100% {
+    transform: scale(0.95);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.07);
+    opacity: 1;
+  }
+}
+
+/* ZZZ */
+.naruto-zzz {
+  position: absolute;
+  top: 6px;
+  right: 12px;
+  pointer-events: none;
+  font-weight: 700;
+  font-size: 11px;
+  color: #60a5fa;
+  letter-spacing: 0.05em;
+}
+
+.naruto-zzz span {
+  display: inline-block;
+  animation: naruto-float-z 2.2s ease-in-out infinite;
+}
+
+.naruto-zzz span:nth-child(2) {
+  animation-delay: 0.45s;
+  font-size: 13px;
+}
+
+.naruto-zzz span:nth-child(3) {
+  animation-delay: 0.9s;
+  font-size: 15px;
+}
+
+@keyframes naruto-float-z {
+  0% {
+    opacity: 0;
+    transform: translate(0, 6px);
+  }
+  40% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(8px, -14px);
+  }
+}

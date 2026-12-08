@@ -17,6 +17,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { AlarmOverlay } from './components/AlarmOverlay';
 import { DeleteConfirmModal } from './components/DeleteConfirmModal';
 import { MiniCalendar } from './components/MiniCalendar';
+import { NarutoPet } from './components/NarutoPet/NarutoPet';
 import { SearchModal } from './components/SearchModal';
 import { TaskModal } from './components/TaskModal';
 import { AppProvider, useApp } from './context/AppContext';
@@ -604,6 +605,8 @@ function AppShell() {
       />
 
       <AlarmOverlay onOpenTask={openEditTask} />
+
+      <NarutoPet />
     </div>
   );
 }
